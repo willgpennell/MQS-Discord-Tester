@@ -8,6 +8,7 @@ export interface Profile {
   discord_avatar_url: string
   is_guild_member: boolean
   guild_roles: string[]
+  has_password: boolean
   created_at: string
   updated_at: string
 }
@@ -21,6 +22,21 @@ export async function fetchMe(accessToken: string): Promise<Profile> {
 
   if (!response.ok) {
     throw new Error(`Failed to fetch profile (${response.status})`)
+  }
+
+  return response.json()
+}
+
+export async function confirmPasswordSet(accessToken: string): Promise<Profile> {
+  const response = await fetch(`${API_BASE_URL}/accounts/confirm-password-set/`, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${accessToken}`,
+    },
+  })
+
+  if (!response.ok) {
+    throw new Error(`Failed to confirm password (${response.status})`)
   }
 
   return response.json()
