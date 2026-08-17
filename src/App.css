@@ -1,0 +1,88 @@
+.auth-shell {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-card {
+  width: 360px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px 32px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.auth-card h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.discord-button,
+.signout-button,
+.profile button {
+  font: inherit;
+  font-size: 15px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.discord-button {
+  background: #5865f2;
+  border-color: #5865f2;
+  color: white;
+  font-weight: 500;
+}
+
+.discord-button:hover {
+  background: #4752c4;
+}
+
+.signout-button {
+  background: transparent;
+  border-color: var(--border);
+}
+
+.auth-error {
+  color: #e5484d;
+  font-size: 14px;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+}
+
+.username {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.detail {
+  font-size: 14px;
+}
+
+.profile button {
+  margin-top: 8px;
+}
